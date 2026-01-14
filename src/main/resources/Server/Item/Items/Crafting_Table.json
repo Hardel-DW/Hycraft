@@ -1,0 +1,35 @@
+{
+  "TranslationProperties": {
+    "Name": "items.Crafting_Table.name"
+  },
+  "Icon": "Icons/ItemsGenerated/Crafting_Table.png",
+  "Categories": [
+    "Blocks.Ores"
+  ],
+  "Quality": "Common",
+  "BlockType": {
+    "Flags": {
+      "IsUsable": true
+    },
+    "Material": "Solid",
+    "DrawType": "Cube",
+    "VariantRotation": "None",
+    "Textures": [
+      {
+        "Weight": 1,
+        "Up": "Resources/crafting_table_top.png",
+        "Down": "Resources/oak_planks.png",
+        "North": "Resources/crafting_table_side.png",
+        "South": "Resources/crafting_table_side.png",
+        "East": "Resources/crafting_table_side.png",
+        "West": "Resources/crafting_table_side.png"
+      }
+    ],
+    "ParticleColor": "#0000f4",
+    "Interactions": {
+      "Use": "Hycraft_Open_CraftingTable"
+    }
+  },
+  "PlayerAnimationsId": "Block",
+  "ItemLevel": 80
+}

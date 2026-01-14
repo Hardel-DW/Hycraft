@@ -1,0 +1,166 @@
+$C = "../Common.ui";
+
+$C.@PageOverlay {
+  $C.@Container {
+    Anchor: (Width: 450, Height: 350);
+
+    #Title {
+      Group {
+        $C.@Title {
+          @Text = "Crafting Table";
+        }
+      }
+    }
+
+    #Content {
+      LayoutMode: Top;
+      Padding: (Left: 20, Right: 20, Top: 20, Bottom: 20);
+
+      Group #CraftingArea {
+        LayoutMode: Left;
+        Anchor: (Height: 160);
+
+        Label { FlexWeight: 1; }
+
+        Group #InputGrid {
+          LayoutMode: Top;
+          Anchor: (Width: 156);
+
+          Group #Row0 {
+            LayoutMode: Left;
+            Anchor: (Height: 52);
+
+            Group #Slot0 {
+              Anchor: (Width: 50, Height: 50);
+              Background: #3a3a3a(0.9);
+              OutlineColor: #5a5a5a;
+              OutlineSize: 2;
+            }
+            Group #Slot1 {
+              Anchor: (Width: 50, Height: 50, Left: 3);
+              Background: #3a3a3a(0.9);
+              OutlineColor: #5a5a5a;
+              OutlineSize: 2;
+            }
+            Group #Slot2 {
+              Anchor: (Width: 50, Height: 50, Left: 3);
+              Background: #3a3a3a(0.9);
+              OutlineColor: #5a5a5a;
+              OutlineSize: 2;
+            }
+          }
+
+          Group #Row1 {
+            LayoutMode: Left;
+            Anchor: (Height: 52, Top: 3);
+
+            Group #Slot3 {
+              Anchor: (Width: 50, Height: 50);
+              Background: #3a3a3a(0.9);
+              OutlineColor: #5a5a5a;
+              OutlineSize: 2;
+            }
+            Group #Slot4 {
+              Anchor: (Width: 50, Height: 50, Left: 3);
+              Background: #3a3a3a(0.9);
+              OutlineColor: #5a5a5a;
+              OutlineSize: 2;
+            }
+            Group #Slot5 {
+              Anchor: (Width: 50, Height: 50, Left: 3);
+              Background: #3a3a3a(0.9);
+              OutlineColor: #5a5a5a;
+              OutlineSize: 2;
+            }
+          }
+
+          Group #Row2 {
+            LayoutMode: Left;
+            Anchor: (Height: 52, Top: 3);
+
+            Group #Slot6 {
+              Anchor: (Width: 50, Height: 50);
+              Background: #3a3a3a(0.9);
+              OutlineColor: #5a5a5a;
+              OutlineSize: 2;
+            }
+            Group #Slot7 {
+              Anchor: (Width: 50, Height: 50, Left: 3);
+              Background: #3a3a3a(0.9);
+              OutlineColor: #5a5a5a;
+              OutlineSize: 2;
+            }
+            Group #Slot8 {
+              Anchor: (Width: 50, Height: 50, Left: 3);
+              Background: #3a3a3a(0.9);
+              OutlineColor: #5a5a5a;
+              OutlineSize: 2;
+            }
+          }
+        }
+
+        Group #ArrowArea {
+          Anchor: (Width: 80, Left: 15);
+          LayoutMode: Top;
+
+          Label { FlexWeight: 1; }
+
+          Group #Arrow {
+            Anchor: (Width: 50, Height: 30);
+            Background: #93844c(0.8);
+          }
+
+          Label { FlexWeight: 1; }
+        }
+
+        Group #OutputArea {
+          Anchor: (Width: 70, Left: 15);
+          LayoutMode: Top;
+
+          Label { FlexWeight: 1; }
+
+          Group #OutputSlot {
+            Anchor: (Width: 64, Height: 64);
+            Background: #4a3a2a(0.9);
+            OutlineColor: #c4a84c;
+            OutlineSize: 3;
+          }
+
+          Label { FlexWeight: 1; }
+        }
+
+        Label { FlexWeight: 1; }
+      }
+
+      Group #InventoryArea {
+        LayoutMode: Top;
+        Anchor: (Top: 20);
+
+        Label #InventoryLabel {
+          Text: "Inventory";
+          Style: (
+            FontSize: 16,
+            TextColor: #aaaaaa
+          );
+        }
+
+        Group #InventoryPlaceholder {
+          Anchor: (Height: 80, Top: 10);
+          Background: #2a2a2a(0.5);
+          OutlineColor: #4a4a4a;
+          OutlineSize: 1;
+
+          Label {
+            Text: "(Player inventory coming soon)";
+            Style: (
+              FontSize: 14,
+              TextColor: #666666
+            );
+          }
+        }
+      }
+    }
+  }
+}
+
+$C.@BackButton {}
